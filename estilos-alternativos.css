@@ -1,0 +1,206 @@
+/* ==========================================================================
+   TEMA ALTERNATIVO (claro, inspirado no console branco)
+   Portal PS4 Games | Aluno: Enzo Camelo de Oliveira | Turma 166 - TDS | IFPI - IAW
+
+   PALETA DE CORES (usada em todas as paginas):
+   Fundo da pagina ........ ghostwhite
+   Paineis ................ white
+   Paineis destacados ..... #ffeedd
+   Texto .................. #25283d
+   Cor principal .......... #ff6b00
+   Cor secundaria ......... #00796b
+   Menu, cabecalhos de tabela e rodape ... #25283d
+   Cores dos botoes do controle (etiquetas): verde, vermelho, azul e rosa
+   ========================================================================== */
+
+/* Fontes importadas do Google Fonts (com fontes alternativas definidas abaixo) */
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap");
+
+/* ---------- 1. SELETORES DE TAGS ---------- */
+/* Faz a largura incluir o preenchimento e a borda (facilita os percentuais) */
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Nunito', Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #25283d;
+    background-color: ghostwhite;
+    background-image: url("imagens/fundo-claro.png");
+    background-repeat: repeat;
+    background-position: center top;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+/* Seletor agrupado: todos os titulos compartilham fonte, peso e espacamento */
+h1, h2, h3 {
+    font-family: 'Rajdhani', 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #1d2140;
+}
+
+h1 { font-size: 2rem; text-transform: uppercase; text-align: center; margin: 0.6em 0 0.3em 0; }
+h2 { font-size: 1.5rem; border-bottom: 3px solid #ff6b00; padding-bottom: 6px; margin-top: 1.8em; }
+h3 { font-size: 1.2rem; color: #00796b; margin-bottom: 0.2em; }
+
+p { margin: 0.7em 0; text-align: left; }
+strong { font-weight: 700; color: #00796b; }
+em { font-style: italic; }
+u { text-decoration: underline; }
+abbr { text-decoration: underline dotted; cursor: help; }
+hr { border: 0; border-top: 2px dashed #d0d5e6; margin: 24px 0; }
+img { border: 0; }
+pre {
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.4;
+    background-color: #ffeedd;
+    border-left: 6px solid #ff6b00;
+    padding: 12px;
+    overflow: auto;
+}
+dt { font-weight: 700; color: #00796b; margin-top: 0.9em; }
+dd { margin-left: 1.5rem; }
+caption { font-weight: 700; font-size: 1.05rem; padding: 8px; text-align: left; }
+
+/* ---------- 2. LINKS (ordem: link, visited, focus, hover, active) ---------- */
+a:link { color: #0057b8; text-decoration: underline; }
+a:visited { color: #7b3fa0; }
+a:focus { outline: 3px solid #00796b; }
+a:hover { color: #d84a00; text-decoration: none; }
+a:active { color: #00796b; }
+
+/* ---------- 3. ESTRUTURA DA PAGINA (IDs) ---------- */
+#pagina {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+#cabecalho {
+    background-image: linear-gradient(90deg, #ff6b00, #ffc27a);
+    color: #25283d;
+    padding: 16px 24px;
+}
+
+#conteudo { padding: 8px 28px 24px 28px; }
+
+#menu { background-color: #25283d; text-align: left; }
+#menu ul { list-style-type: none; margin: 0; padding: 0; }
+#menu li { display: inline-block; }
+#menu a:link, #menu a:visited {
+    display: inline-block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    font-family: 'Rajdhani', 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+#menu a:focus { outline: 3px solid #00796b; }
+#menu a:hover { background-color: #ff6b00; color: white; }
+#menu a:active { background-color: #00796b; color: white; }
+#menu a.ativo:link, #menu a.ativo:visited { border-bottom: 4px solid #00796b; }
+
+#rodape {
+    background-color: #25283d;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    padding: 12px 24px 20px 24px;
+}
+#rodape a:link, #rodape a:visited { color: white; }
+#rodape a:hover { color: #00796b; }
+
+/* ---------- 4. CLASSES ---------- */
+/* Logotipo e identidade do cabecalho */
+.logo { width: 64px; height: 64px; vertical-align: middle; margin-right: 14px; }
+.marca { font-family: 'Rajdhani', 'Trebuchet MS', sans-serif; font-size: 1.6rem; font-weight: 700; letter-spacing: 2px; text-transform: capitalize; vertical-align: middle; }
+.slogan { font-style: italic; margin: 6px 0 0 0; }
+
+/* Cartoes de jogos em destaque */
+.card {
+    display: inline-block;
+    width: 30%;
+    margin: 1%;
+    padding: 10px;
+    vertical-align: top;
+    text-align: center;
+    background-color: #ffeedd;
+    border: 2px solid #d0d5e6;
+}
+.card img { width: 100%; height: auto; }
+.card p { text-align: center; font-size: 14px; }
+
+/* Ficha de cada jogo */
+.ficha { margin: 24px 0; padding: 14px; background-color: #ffeedd; border: 2px solid #d0d5e6; }
+.ficha .capa { width: 27%; height: auto; margin-right: 2%; vertical-align: top; }
+.ficha .dados { display: inline-block; width: 68%; vertical-align: top; }
+.ficha h3 { margin-top: 0; }
+
+/* Menu vertical (links para partes da mesma pagina) */
+.indice { background-color: #ffeedd; border-left: 6px solid #ff6b00; padding: 8px 20px; margin: 18px 0; }
+.indice h2 { border: 0; margin: 0.4em 0 0 0; font-size: 1.1rem; }
+
+/* Etiquetas de genero (cores dos botoes do controle) */
+.tag { display: inline-block; padding: 2px 10px; font-size: 14px; font-weight: 700; letter-spacing: 1px; color: #0b1230; }
+.tag-triangulo { background-color: #2ecc71; }
+.tag-circulo { background-color: #ff6b6b; }
+.tag-cruz { background-color: #4aa3ff; }
+.tag-quadrado { background-color: rgb(240, 138, 208); }
+
+.aviso { border: 2px dashed #00796b; padding: 4px 16px; margin: 18px 0; }
+.topo-link { text-align: right; font-size: 14px; }
+.texto-justificado { text-align: justify; }
+.destaque { font-weight: 700; color: #ff6b00; }
+
+/* Tamanhos de imagens (largura e altura mantendo a proporcao) */
+.mini { width: 60px; height: 84px; }
+.meia { width: 50%; height: auto; }
+.controle { width: 40%; height: auto; display: block; margin: 0 auto; }
+.animacao { width: 300px; height: 60px; display: block; margin: 12px auto; }
+.centro { text-align: center; }
+
+/* ---------- 5. LISTAS ---------- */
+ul.marcador { list-style-image: url("imagens/marcador.png"); }
+ul ul { list-style-type: circle; }
+ul ul ul { list-style-type: square; }
+ol.romano { list-style-type: upper-roman; }
+ol.letras { list-style-type: lower-alpha; }
+ol.ranking { list-style-type: decimal-leading-zero; font-weight: 700; }
+ol.ranking li { padding: 3px 0; }
+ol.ranking a:link, ol.ranking a:visited { font-weight: 700; }
+
+/* ---------- 6. TABELAS ---------- */
+table { width: 100%; margin: 18px 0; font-size: 0.95rem; }
+th, td { text-align: center; vertical-align: middle; padding: 8px; }
+th {
+    background-color: #25283d;
+    color: white;
+    font-family: 'Rajdhani', 'Trebuchet MS', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+.tabela-juntas { border: 2px solid #d0d5e6; border-collapse: collapse; }
+.tabela-juntas th, .tabela-juntas td { border: 1px solid #d0d5e6; }
+.tabela-separadas { border: 3px solid #ff6b00; border-collapse: separate; border-spacing: 6px; }
+.tabela-separadas th, .tabela-separadas td { border: 1px solid #d0d5e6; }
+tbody tr:nth-child(odd) { background-color: white; }
+tbody tr:nth-child(even) { background-color: rgb(241, 243, 250); }
+td.esquerda { text-align: left; }
+td.direita { text-align: right; }
+td.topo { vertical-align: top; }
+td.jogo-celula { background-color: #ffeedd; font-weight: 700; }
+td.minimo { background-color: rgba(255, 107, 107, 0.28); font-weight: 700; }
+td.recomendado { background-color: rgba(46, 204, 113, 0.28); font-weight: 700; }
+td.nota { font-family: 'Rajdhani', 'Trebuchet MS', sans-serif; font-size: 1.2rem; font-weight: 700; color: #ff6b00; }
+tfoot td { font-style: italic; font-size: 14px; }
+
+/* ---------- 7. AJUSTES EXCLUSIVOS DO TEMA ALTERNATIVO ---------- */
+h1 { text-align: left; border-left: 10px solid #ff6b00; padding-left: 14px; }
+h2 { border-bottom-style: dotted; }
+.card, .ficha { border-style: dashed; }
+

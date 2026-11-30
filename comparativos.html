@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tabelas comparando consoles e requisitos de PC dos jogos famosos do PS4.">
+    <title>Comparativos Técnicos | Portal PS4 Games</title>
+    <!-- Favicon personalizado -->
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <!-- Folha de estilos principal (compartilhada por todas as páginas) -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="topo">
+    <!-- Aluno: Enzo Camelo de Oliveira | Turma 166 | TDS | IFPI - IAW -->
+    <div id="pagina">
+
+        <!-- ===== Cabeçalho ===== -->
+        <header id="cabecalho">
+            <a href="index.html"><img class="logo" src="imagens/logo.svg" alt="Logotipo do Portal PS4 Games com os símbolos círculo, triângulo, xis e quadrado"></a>
+            <span class="marca">Portal PS4 Games</span>
+            <p class="slogan">Os maiores jogos do PlayStation&reg; 4, reunidos em um só lugar.</p>
+        </header>
+
+        <!-- ===== Menu de navegação horizontal (presente em todas as páginas) ===== -->
+        <nav id="menu">
+            <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="jogos.html">Jogos</a></li>
+                    <li><a href="rankings.html">Rankings</a></li>
+                    <li><a href="comparativos.html" class="ativo">Comparativos</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+
+        <!-- ===== Conteúdo principal ===== -->
+        <main id="conteudo">
+            <h1>Comparativos Técnicos</h1>
+            <p>Dados para entender o hardware por trás dos jogos. Os valores são <em>aproximados</em> e foram reunidos de fontes públicas (veja as <a href="sobre.html#referencias">referências</a>).</p>
+
+            <!-- Menu vertical: links para partes desta mesma página -->
+            <nav class="indice">
+                <h2>Nesta página</h2>
+                <ul>
+                    <li><a href="#plataformas">Comparativo de plataformas</a></li>
+                    <li><a href="#requisitos">Requisitos mínimos e recomendados (PC)</a></li>
+                    <li><a href="#ficha-ps4">Ficha técnica do PS4</a></li>
+                </ul>
+            </nav>
+
+            <h2 id="plataformas">Comparativo de plataformas</h2>
+            <table class="tabela-juntas">
+                <caption>Consoles da geração do PS4 e o sucessor PS5</caption>
+                <thead>
+                    <tr>
+                        <th rowspan="2">Console</th>
+                        <th rowspan="2">Lançamento</th>
+                        <th colspan="3">Processamento</th>
+                        <th rowspan="2">Armazenamento</th>
+                    </tr>
+                    <tr><th>Processador</th><th>Memória</th><th>Poder gráfico</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td class="jogo-celula">PlayStation 4</td><td>Nov. 2013</td><td>AMD Jaguar, 8 núcleos</td><td>8 GB GDDR5</td><td>1,84 TFLOPS</td><td>HD de 500 GB</td></tr>
+                    <tr><td class="jogo-celula">PlayStation 4 Pro</td><td>Nov. 2016</td><td>AMD Jaguar, 8 núcleos</td><td>8 GB GDDR5 + 1 GB DDR3</td><td>4,2 TFLOPS</td><td>HD de 1 TB</td></tr>
+                    <tr><td class="jogo-celula">Xbox One</td><td>Nov. 2013</td><td>AMD Jaguar, 8 núcleos</td><td>8 GB DDR3</td><td>1,31 TFLOPS</td><td>HD de 500 GB</td></tr>
+                    <tr><td class="jogo-celula">Xbox One X</td><td>Nov. 2017</td><td>AMD Jaguar, 8 núcleos</td><td>12 GB GDDR5</td><td>6 TFLOPS</td><td>HD de 1 TB</td></tr>
+                    <tr><td class="jogo-celula">PlayStation 5</td><td>Nov. 2020</td><td>AMD Zen 2, 8 núcleos</td><td>16 GB GDDR6</td><td>10,28 TFLOPS</td><td>SSD de 825 GB</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><td colspan="6">TFLOPS mede quantos trilhões de cálculos a placa gráfica faz por segundo. Veja mais no <a href="sobre.html#glossario">glossário</a>.</td></tr>
+                </tfoot>
+            </table>
+
+            <h2 id="requisitos">Requisitos mínimos e recomendados (versão de PC)</h2>
+            <p>No PS4 o hardware é fixo, então basta inserir o disco. Já no computador, o jogo pede peças mínimas para rodar e peças <strong>recomendadas</strong> para rodar bem. Clique na capa para voltar à ficha do jogo.</p>
+            <table class="tabela-separadas">
+                <caption>Requisitos técnicos de quatro jogos famosos no PC</caption>
+                <thead>
+                    <tr>
+                        <th rowspan="2">Jogo</th>
+                        <th rowspan="2">Nível</th>
+                        <th colspan="3">Componentes</th>
+                        <th rowspan="2">Espaço em disco</th>
+                    </tr>
+                    <tr><th>Processador</th><th>Memória RAM</th><th>Placa de vídeo</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="jogo-celula" rowspan="2"><a href="jogos.html#gta-v"><img class="mini" src="imagens/capa-gta-v.jpg" alt="Capa do jogo Grand Theft Auto V para PlayStation 4"></a><br><a href="jogos.html#gta-v">Grand Theft Auto V</a></td>
+                        <td class="minimo">Mínimo</td>
+                        <td class="esquerda">Intel Core 2 Quad Q6600 / AMD Phenom 9850</td><td>4 GB</td><td class="esquerda">NVIDIA 9800 GT 1 GB / AMD HD 4870 1 GB</td><td class="direita">72 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="recomendado">Recomendado</td>
+                        <td class="esquerda">Intel Core i5 3470 / AMD FX-8350</td><td>8 GB</td><td class="esquerda">NVIDIA GTX 660 2 GB / AMD HD 7870 2 GB</td><td class="direita">72 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="jogo-celula" rowspan="2"><a href="jogos.html#rdr2"><img class="mini" src="imagens/capa-rdr2.jpg" alt="Capa do jogo Red Dead Redemption 2 para PlayStation 4"></a><br><a href="jogos.html#rdr2">Red Dead Redemption 2</a></td>
+                        <td class="minimo">Mínimo</td>
+                        <td class="esquerda">Intel Core i5-2500K / AMD FX-6300</td><td>8 GB</td><td class="esquerda">NVIDIA GTX 770 2 GB / AMD R9 280 3 GB</td><td class="direita">150 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="recomendado">Recomendado</td>
+                        <td class="esquerda">Intel Core i7-4770K / AMD Ryzen 5 1500X</td><td>12 GB</td><td class="esquerda">NVIDIA GTX 1060 6 GB / AMD RX 480 4 GB</td><td class="direita">150 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="jogo-celula" rowspan="2"><a href="jogos.html#witcher3"><img class="mini" src="imagens/capa-witcher3.jpg" alt="Capa do jogo The Witcher 3: Wild Hunt para PlayStation 4"></a><br><a href="jogos.html#witcher3">The Witcher 3: Wild Hunt</a></td>
+                        <td class="minimo">Mínimo</td>
+                        <td class="esquerda">Intel Core i5-2500K / AMD Phenom II X4 940</td><td>6 GB</td><td class="esquerda">NVIDIA GTX 660 / AMD HD 7870</td><td class="direita">35 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="recomendado">Recomendado</td>
+                        <td class="esquerda">Intel Core i7 3770 / AMD FX-8350</td><td>8 GB</td><td class="esquerda">NVIDIA GTX 770 / AMD R9 290</td><td class="direita">35 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="jogo-celula" rowspan="2"><a href="jogos.html#re2"><img class="mini" src="imagens/capa-re2.jpg" alt="Capa do jogo Resident Evil 2 para PlayStation 4"></a><br><a href="jogos.html#re2">Resident Evil 2</a></td>
+                        <td class="minimo">Mínimo</td>
+                        <td class="esquerda">Intel Core i5-4460 / AMD FX-6300</td><td>8 GB</td><td class="esquerda">NVIDIA GTX 760 / AMD R7 260x</td><td class="direita">26 GB</td>
+                    </tr>
+                    <tr>
+                        <td class="recomendado">Recomendado</td>
+                        <td class="esquerda">Intel Core i7 3770 / AMD FX-9590</td><td>8 GB</td><td class="esquerda">NVIDIA GTX 960 / AMD RX 460</td><td class="direita">26 GB</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 id="ficha-ps4">Ficha técnica do PS4 (texto pré-formatado)</h2>
+            <pre>
+            CONSOLE ........ PlayStation 4 (modelo original)
+            LANÇAMENTO ..... 15/11/2013 (EUA) | 29/11/2013 (Brasil)
+            PROCESSADOR .... AMD Jaguar x86-64, 8 núcleos
+            GRÁFICOS ....... AMD Radeon, cerca de 1,84 TFLOPS
+            MEMÓRIA ........ 8 GB GDDR5
+            ARMAZENAMENTO .. HD de 500 GB
+            LEITOR ......... Blu-ray
+            CONTROLE ....... DualShock 4
+            </pre>
+            <p class="topo-link"><a href="#topo">Voltar ao topo</a></p>
+        </main>
+
+        <!-- ===== Rodapé com identificação do aluno ===== -->
+        <footer id="rodape">
+            <p><a href="#topo">&uarr; Voltar ao topo</a></p>
+            <hr>
+            <p>&copy; 2026 Portal PS4 Games. PlayStation&reg; e PS4&trade; são marcas da Sony Interactive Entertainment. Site escolar, sem fins comerciais.</p>
+            <p>Desenvolvido por <strong>Enzo Camelo de Oliveira</strong> &bull; Turma 166 &bull; Técnico em Desenvolvimento de Sistemas (TDS) &bull; IFPI &mdash; disciplina IAW</p>
+        </footer>
+
+    </div>
+</body>
+</html>
